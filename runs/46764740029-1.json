@@ -1,0 +1,176 @@
+{
+  "suite": "trial-division-native-v3",
+  "time": "2026-12-01T22:55:59.571Z",
+  "commit": "40c341472b79389f2be5b409fee103db3deb91bf",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "runner": "20261122.23.1",
+  "jobs": [
+    {
+      "name": "rust",
+      "version": "1.100.1",
+      "previous": "1.100.0"
+    },
+    {
+      "name": "node",
+      "version": "24.23.0",
+      "previous": null
+    },
+    {
+      "name": "node",
+      "version": "26.14.0",
+      "previous": "26.13.1"
+    },
+    {
+      "name": "eclipse-temurin",
+      "version": "8u514-b01",
+      "previous": null
+    },
+    {
+      "name": "eclipse-temurin",
+      "version": "11.0.33.1_1",
+      "previous": "8u514-b01"
+    }
+  ],
+  "results": [
+    {
+      "name": "rust",
+      "variant": "Rust",
+      "version": "1.100.0",
+      "image": "rust@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254",
+      "samples": [
+        {
+          "seconds": 0.924157,
+          "peakKiB": 1900
+        },
+        {
+          "seconds": 0.925096,
+          "peakKiB": 2020
+        },
+        {
+          "seconds": 0.92405,
+          "peakKiB": 1924
+        }
+      ]
+    },
+    {
+      "name": "rust",
+      "variant": "Rust",
+      "version": "1.100.1",
+      "image": "rust@sha256:a3bc561ec852be20425a44271bb91b77669b42e6a46e6798b3e1d4d7f4666674",
+      "samples": [
+        {
+          "seconds": 0.925309,
+          "peakKiB": 1992
+        },
+        {
+          "seconds": 0.924522,
+          "peakKiB": 2040
+        },
+        {
+          "seconds": 0.924478,
+          "peakKiB": 1956
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "24.23.0",
+      "image": "node@sha256:cc20f01f0ea153efb1ec65804424f45637920784bba93874171d228c386fcb5f",
+      "samples": [
+        {
+          "seconds": 0.959998,
+          "peakKiB": 53144
+        },
+        {
+          "seconds": 0.955536,
+          "peakKiB": 53052
+        },
+        {
+          "seconds": 0.956275,
+          "peakKiB": 52948
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "26.13.1",
+      "image": "node@sha256:f8e5d4bb28fa55c74f1345166a082a10b7c68f22304350c1ce0d18358ae94996",
+      "samples": [
+        {
+          "seconds": 0.962492,
+          "peakKiB": 53964
+        },
+        {
+          "seconds": 0.954346,
+          "peakKiB": 53864
+        },
+        {
+          "seconds": 0.953555,
+          "peakKiB": 54000
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "26.14.0",
+      "image": "node@sha256:6d0ae40489ede3f88e546051a5cfb39e4f84390909f8966590da1956b37ad65c",
+      "samples": [
+        {
+          "seconds": 0.955898,
+          "peakKiB": 55588
+        },
+        {
+          "seconds": 0.95535,
+          "peakKiB": 54976
+        },
+        {
+          "seconds": 0.956497,
+          "peakKiB": 55548
+        }
+      ]
+    },
+    {
+      "name": "eclipse-temurin",
+      "variant": "Java",
+      "version": "8u514-b01",
+      "image": "eclipse-temurin@sha256:7b89c1ffc8dda7ddbff516ab62e9130261f3968b20443a930a3a11043e32f7b4",
+      "samples": [
+        {
+          "seconds": 0.971876,
+          "peakKiB": 27172
+        },
+        {
+          "seconds": 0.975196,
+          "peakKiB": 26672
+        },
+        {
+          "seconds": 0.967341,
+          "peakKiB": 26980
+        }
+      ]
+    },
+    {
+      "name": "eclipse-temurin",
+      "variant": "Java",
+      "version": "11.0.33.1_1",
+      "image": "eclipse-temurin@sha256:8dc4afeaef0575b1417884d83fb38b16263525ade09d9b303b609140e0c4bffc",
+      "samples": [
+        {
+          "seconds": 0.963498,
+          "peakKiB": 37480
+        },
+        {
+          "seconds": 0.965465,
+          "peakKiB": 37884
+        },
+        {
+          "seconds": 0.969073,
+          "peakKiB": 37236
+        }
+      ]
+    }
+  ]
+}
