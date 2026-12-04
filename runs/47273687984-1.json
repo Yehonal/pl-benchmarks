@@ -1,0 +1,96 @@
+{
+  "suite": "trial-division-native-v3",
+  "time": "2026-12-04T05:25:31.593Z",
+  "commit": "40c341472b79389f2be5b409fee103db3deb91bf",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "runner": "20261129.29.1",
+  "jobs": [
+    {
+      "name": "pypy",
+      "version": "3.12-8.1.1",
+      "previous": "3.12-8.0.1"
+    }
+  ],
+  "results": [
+    {
+      "name": "pypy",
+      "variant": "PyPy",
+      "version": "3.12-8.0.1",
+      "image": "pypy@sha256:4a7794b8d0fa2f4397186dd80934336423444d309e20d7539de4e67db7bdaecb",
+      "samples": [
+        {
+          "seconds": 1.222854,
+          "peakKiB": 67040
+        },
+        {
+          "seconds": 1.190661,
+          "peakKiB": 59236
+        },
+        {
+          "seconds": 1.189816,
+          "peakKiB": 59000
+        }
+      ]
+    },
+    {
+      "name": "pypy",
+      "variant": "PyPy-noJIT",
+      "version": "3.12-8.0.1",
+      "image": "pypy@sha256:4a7794b8d0fa2f4397186dd80934336423444d309e20d7539de4e67db7bdaecb",
+      "samples": [
+        {
+          "seconds": 32.459853,
+          "peakKiB": 55220
+        },
+        {
+          "seconds": 32.343272,
+          "peakKiB": 55212
+        },
+        {
+          "seconds": 32.182115,
+          "peakKiB": 55488
+        }
+      ]
+    },
+    {
+      "name": "pypy",
+      "variant": "PyPy",
+      "version": "3.12-8.1.1",
+      "image": "pypy@sha256:e6c781b522158ca9946d02b1fff15fda33159649c43b5bcbdb1f7ba697a43ac2",
+      "samples": [
+        {
+          "seconds": 1.209634,
+          "peakKiB": 63676
+        },
+        {
+          "seconds": 1.18866,
+          "peakKiB": 58976
+        },
+        {
+          "seconds": 1.184473,
+          "peakKiB": 58796
+        }
+      ]
+    },
+    {
+      "name": "pypy",
+      "variant": "PyPy-noJIT",
+      "version": "3.12-8.1.1",
+      "image": "pypy@sha256:e6c781b522158ca9946d02b1fff15fda33159649c43b5bcbdb1f7ba697a43ac2",
+      "samples": [
+        {
+          "seconds": 32.114043,
+          "peakKiB": 55136
+        },
+        {
+          "seconds": 32.128634,
+          "peakKiB": 55432
+        },
+        {
+          "seconds": 32.147191,
+          "peakKiB": 55360
+        }
+      ]
+    }
+  ]
+}
