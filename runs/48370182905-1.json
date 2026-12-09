@@ -1,0 +1,266 @@
+{
+  "suite": "trial-division-native-v3",
+  "time": "2026-12-09T18:08:58.761Z",
+  "commit": "40c341472b79389f2be5b409fee103db3deb91bf",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "runner": "20261129.29.1",
+  "jobs": [
+    {
+      "name": "golang",
+      "version": "1.26.12",
+      "previous": null
+    },
+    {
+      "name": "golang",
+      "version": "1.27.5",
+      "previous": "1.27.4"
+    },
+    {
+      "name": "node",
+      "version": "22.24.0",
+      "previous": null
+    },
+    {
+      "name": "node",
+      "version": "24.24.0",
+      "previous": "24.23.0"
+    },
+    {
+      "name": "node",
+      "version": "26.15.0",
+      "previous": "26.14.0"
+    },
+    {
+      "name": "python",
+      "version": "3.14.11",
+      "previous": null
+    },
+    {
+      "name": "python",
+      "version": "3.15.3",
+      "previous": "3.15.2"
+    }
+  ],
+  "results": [
+    {
+      "name": "golang",
+      "variant": "Go",
+      "version": "1.26.12",
+      "image": "golang@sha256:805f66418d40714e1e2d270cf9f67d6e5e058bb059f0a39d3e51e924b27e33a8",
+      "samples": [
+        {
+          "seconds": 1.053046,
+          "peakKiB": 1988
+        },
+        {
+          "seconds": 1.054122,
+          "peakKiB": 1988
+        },
+        {
+          "seconds": 1.051917,
+          "peakKiB": 1988
+        }
+      ]
+    },
+    {
+      "name": "golang",
+      "variant": "Go",
+      "version": "1.27.4",
+      "image": "golang@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+      "samples": [
+        {
+          "seconds": 1.065141,
+          "peakKiB": 1856
+        },
+        {
+          "seconds": 1.064415,
+          "peakKiB": 1856
+        },
+        {
+          "seconds": 1.066053,
+          "peakKiB": 1856
+        }
+      ]
+    },
+    {
+      "name": "golang",
+      "variant": "Go",
+      "version": "1.27.5",
+      "image": "golang@sha256:6db9523eb7ed8157357b9730693b4f860d7b087b22b3beda68c31f222a90f3c4",
+      "samples": [
+        {
+          "seconds": 1.06605,
+          "peakKiB": 1856
+        },
+        {
+          "seconds": 1.064213,
+          "peakKiB": 1856
+        },
+        {
+          "seconds": 1.064038,
+          "peakKiB": 1856
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "22.24.0",
+      "image": "node@sha256:a9d1a8d55c021ed343f07bf360b214da01a663c00e1ea1ab925e64b296611a31",
+      "samples": [
+        {
+          "seconds": 1.018981,
+          "peakKiB": 50372
+        },
+        {
+          "seconds": 1.014247,
+          "peakKiB": 50204
+        },
+        {
+          "seconds": 1.015358,
+          "peakKiB": 50192
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "24.23.0",
+      "image": "node@sha256:9a870218441ce75f25e49dff2ab2a8eefd47004b77da810b4b51986adf4cffcc",
+      "samples": [
+        {
+          "seconds": 1.020049,
+          "peakKiB": 52864
+        },
+        {
+          "seconds": 1.017201,
+          "peakKiB": 52988
+        },
+        {
+          "seconds": 1.019332,
+          "peakKiB": 53056
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "24.24.0",
+      "image": "node@sha256:2eff7bfe375e165896a9398f15ec98647a1882909c9fb31fca16dd3e1dfe3624",
+      "samples": [
+        {
+          "seconds": 1.016496,
+          "peakKiB": 52908
+        },
+        {
+          "seconds": 1.015324,
+          "peakKiB": 53008
+        },
+        {
+          "seconds": 1.015858,
+          "peakKiB": 52976
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "26.14.0",
+      "image": "node@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a",
+      "samples": [
+        {
+          "seconds": 1.011973,
+          "peakKiB": 55384
+        },
+        {
+          "seconds": 1.009734,
+          "peakKiB": 55228
+        },
+        {
+          "seconds": 1.013987,
+          "peakKiB": 54928
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "26.15.0",
+      "image": "node@sha256:dbb2466ce9312874d6fb2e7424c0b85a11ba3da17d1c322d0760c78c47d031ff",
+      "samples": [
+        {
+          "seconds": 1.008598,
+          "peakKiB": 55728
+        },
+        {
+          "seconds": 1.006491,
+          "peakKiB": 55160
+        },
+        {
+          "seconds": 1.007822,
+          "peakKiB": 55332
+        }
+      ]
+    },
+    {
+      "name": "python",
+      "variant": "CPython",
+      "version": "3.14.11",
+      "image": "python@sha256:38299adf50ec9b8cc70f7578c1f18c17d151c41a527915db0a4f338a16cad465",
+      "samples": [
+        {
+          "seconds": 27.30679,
+          "peakKiB": 9040
+        },
+        {
+          "seconds": 24.281868,
+          "peakKiB": 8532
+        },
+        {
+          "seconds": 23.957119,
+          "peakKiB": 8652
+        }
+      ]
+    },
+    {
+      "name": "python",
+      "variant": "CPython",
+      "version": "3.15.2",
+      "image": "python@sha256:011aa1ec1331c5ebb4a68eb52c64fe5c8d086f3cd7c2b3ea059cf73e17a7a054",
+      "samples": [
+        {
+          "seconds": 19.990081,
+          "peakKiB": 9888
+        },
+        {
+          "seconds": 19.920385,
+          "peakKiB": 8780
+        },
+        {
+          "seconds": 23.709654,
+          "peakKiB": 8732
+        }
+      ]
+    },
+    {
+      "name": "python",
+      "variant": "CPython",
+      "version": "3.15.3",
+      "image": "python@sha256:b6e4f7ec6301241793b5e3da6502585b88552e385752842ca427f198d69f43d2",
+      "samples": [
+        {
+          "seconds": 20.031557,
+          "peakKiB": 10116
+        },
+        {
+          "seconds": 20.650324,
+          "peakKiB": 9108
+        },
+        {
+          "seconds": 20.235105,
+          "peakKiB": 8820
+        }
+      ]
+    }
+  ]
+}
