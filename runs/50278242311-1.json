@@ -1,0 +1,201 @@
+{
+  "suite": "trial-division-native-v3",
+  "time": "2026-12-18T10:41:19.689Z",
+  "commit": "40c341472b79389f2be5b409fee103db3deb91bf",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "runner": "20261129.29.1",
+  "jobs": [
+    {
+      "name": "node",
+      "version": "26.15.1",
+      "previous": "26.15.0"
+    },
+    {
+      "name": "php",
+      "version": "8.2.37",
+      "previous": null
+    },
+    {
+      "name": "php",
+      "version": "8.3.38",
+      "previous": "8.2.37"
+    },
+    {
+      "name": "php",
+      "version": "8.4.29",
+      "previous": "8.3.38"
+    },
+    {
+      "name": "php",
+      "version": "8.5.14",
+      "previous": "8.4.29"
+    },
+    {
+      "name": "php",
+      "version": "8.6.1",
+      "previous": "8.6.0"
+    }
+  ],
+  "results": [
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "26.15.0",
+      "image": "node@sha256:dbb2466ce9312874d6fb2e7424c0b85a11ba3da17d1c322d0760c78c47d031ff",
+      "samples": [
+        {
+          "seconds": 0.965708,
+          "peakKiB": 54964
+        },
+        {
+          "seconds": 0.966049,
+          "peakKiB": 55368
+        },
+        {
+          "seconds": 0.967474,
+          "peakKiB": 55288
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "variant": "Node",
+      "version": "26.15.1",
+      "image": "node@sha256:f7efbd697621b9f37c18767f5e02f116b2301818fb967b56ee7c049fa5d64be4",
+      "samples": [
+        {
+          "seconds": 0.970292,
+          "peakKiB": 55564
+        },
+        {
+          "seconds": 0.96268,
+          "peakKiB": 55024
+        },
+        {
+          "seconds": 0.95817,
+          "peakKiB": 55544
+        }
+      ]
+    },
+    {
+      "name": "php",
+      "variant": "PHP",
+      "version": "8.2.37",
+      "image": "php@sha256:3e3be71a80d1cc2bf13009a807e6ddb5be6fdb2149243951831d1e90759c72ce",
+      "samples": [
+        {
+          "seconds": 3.124522,
+          "peakKiB": 21828
+        },
+        {
+          "seconds": 3.118711,
+          "peakKiB": 21972
+        },
+        {
+          "seconds": 3.112088,
+          "peakKiB": 22120
+        }
+      ]
+    },
+    {
+      "name": "php",
+      "variant": "PHP",
+      "version": "8.3.38",
+      "image": "php@sha256:135456022d7f6da6cee4b6f8b616ac80d0dae191937ed6b4e790d8cea3a78ef2",
+      "samples": [
+        {
+          "seconds": 3.116532,
+          "peakKiB": 22804
+        },
+        {
+          "seconds": 3.108499,
+          "peakKiB": 22492
+        },
+        {
+          "seconds": 3.100664,
+          "peakKiB": 22508
+        }
+      ]
+    },
+    {
+      "name": "php",
+      "variant": "PHP",
+      "version": "8.4.29",
+      "image": "php@sha256:3b080a77c0f9e77f86d1f1ff2c8b72ba559ecbb32d8cabaf70a49275b6907070",
+      "samples": [
+        {
+          "seconds": 3.147285,
+          "peakKiB": 23552
+        },
+        {
+          "seconds": 3.147403,
+          "peakKiB": 23620
+        },
+        {
+          "seconds": 3.148996,
+          "peakKiB": 23696
+        }
+      ]
+    },
+    {
+      "name": "php",
+      "variant": "PHP",
+      "version": "8.5.14",
+      "image": "php@sha256:1d4f9173ee258dfa94e0494c9ce250e09f22290d4c90ce5a0b7c18e3b17b49ce",
+      "samples": [
+        {
+          "seconds": 3.136734,
+          "peakKiB": 24712
+        },
+        {
+          "seconds": 3.123518,
+          "peakKiB": 24792
+        },
+        {
+          "seconds": 3.116009,
+          "peakKiB": 24840
+        }
+      ]
+    },
+    {
+      "name": "php",
+      "variant": "PHP",
+      "version": "8.6.0",
+      "image": "php@sha256:9bc69093cdff73d2dcf12bc34f4c308b8496a27dc3e6a4d0c332877289c6bf13",
+      "samples": [
+        {
+          "seconds": 3.444951,
+          "peakKiB": 25144
+        },
+        {
+          "seconds": 3.44885,
+          "peakKiB": 25592
+        },
+        {
+          "seconds": 3.44481,
+          "peakKiB": 25248
+        }
+      ]
+    },
+    {
+      "name": "php",
+      "variant": "PHP",
+      "version": "8.6.1",
+      "image": "php@sha256:f147b01a2bd734fd4e08e17dc2d94af736910522e9e6f7a7e36b404bbfc8859a",
+      "samples": [
+        {
+          "seconds": 3.297688,
+          "peakKiB": 25208
+        },
+        {
+          "seconds": 3.296321,
+          "peakKiB": 25088
+        },
+        {
+          "seconds": 3.300288,
+          "peakKiB": 25284
+        }
+      ]
+    }
+  ]
+}
